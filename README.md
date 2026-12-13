@@ -16,12 +16,17 @@ Juego en el que reconstruyes una carrera inventada a partir de pistas. Incluye u
 Aplicación para gestionar imágenes térmicas, que avisa si la emisividad de la cámara no encaja con el material. Junto a Alejandro Rojas García.
 `Angular` `TypeScript` `Bootstrap` `Vercel`
 
+### 🏋️ [Fitness Tracker](https://github.com/pablomontoro5/fitnesstracker)
+Aplicación web para registrar en un solo lugar pasos, entrenamientos, running, nutrición y peso, con estadísticas y objetivos. API propia con cuentas de usuario y datos aislados.
+`Python` `FastAPI` `PostgreSQL` `Supabase` `JavaScript`
+
 ### 🔲 [Matriz LED 8x8 con Wi-Fi](https://github.com/pablomontoro5/MatrizLED_Keypad_ESP8266)
 Matriz LED controlada desde una interfaz web y un teclado físico mediante ESP8266. Junto a [David](https://github.com/davidlw04).
 `Arduino` `C++` `ESP8266`
 
-### 🌦️ Virtual Wardrobe Weather
+### 🌦️ [Virtual Wardrobe Weather](https://github.com/soymontoro04/armariovirtual)
 Te recomienda qué ponerte según tu ropa, el tiempo, la hora y tu ubicación.
+`Python` `FastAPI` `SQLite` `JavaScript` `OpenWeather`
 
 **Más:** Squirtle en 3D (Informática Gráfica) · BurgerHub (gestión de menús)
 
